@@ -28,7 +28,10 @@ nav.links{display:flex;gap:18px;flex-wrap:wrap;font-weight:700;font-size:15px}na
 .lang{border:2px solid #d4af37;background:transparent;color:#fff;border-radius:999px;padding:7px 16px;font-weight:800;cursor:pointer}.lang:hover{background:#d4af37;color:#061630}
 .hero{background:radial-gradient(900px 480px at 85% -10%,#1c4a8a 0,transparent 60%),linear-gradient(135deg,#061630,#0a2a5e 65%,#123a77);color:#fff;padding:74px 0 64px}
 .badge{display:inline-block;border:1px solid #d4af37;color:#f3d97b;border-radius:999px;padding:5px 15px;font-weight:800;font-size:14px}
-h1{font-size:clamp(38px,6vw,64px);line-height:1.12;margin:20px 0 14px}h1 .gold{color:#d4af37}
+h1{font-size:clamp(26px,5.2vw,64px);line-height:1.12;margin:20px 0 14px}h1 .gold{color:#d4af37}
+@media(max-width:860px){h1{font-size:30px;line-height:1.3}}
+@media(max-width:430px){h1{font-size:26px;line-height:1.35}}
+@media(max-width:760px){.float-wa{padding:0;width:52px;height:52px;font-size:0;display:flex;align-items:center;justify-content:center;border-radius:50%;bottom:14px;inset-inline-end:14px}.float-wa::after{content:'\1F4AC';font-size:22px;line-height:1}.hero{padding-bottom:104px}}
 .lead{font-size:clamp(17px,2.4vw,21px);color:#dbe6f7;max-width:780px}
 .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
 .btn{display:inline-block;padding:14px 28px;border-radius:12px;font-weight:900;font-size:17px}
